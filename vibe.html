@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harmony - Vibe</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Scope+One&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link href="home_style.css" rel="stylesheet" type="text/css" />
+    <link href="vibe_style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+
+    <!-- Header / Navigation -->
+    <nav class="menu">
+      <a href="index.html" class="logo-link">
+        <img src="logo.png" alt="Harmony Logo" class="logo" />
+      </a>
+      <a href="index.html">HOME.</a>
+      <a href="discover.html">DISCOVER.</a>
+      <a href="sync.html">SYNC.</a>
+      <a href="vibe.html">VIBE.</a>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="vibe-content">
+      <h1 class="vibe-title">VIBE.</h1>
+      <p class="vibe-subtitle">build your playlist. your sound. your harmony.</p>
+
+      <div class="playlist-generator">
+        <h2 class="generator-heading">Random Playlist Generator</h2>
+        <p class="generator-description">Click the button to get a random playlist name!</p>
+        
+        <div class="playlist-display" id="playlistDisplay">
+          <p class="playlist-name">Click below to generate</p>
+        </div>
+        
+        <button class="generate-btn" id="generateBtn">Generate Playlist</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <nav class="footer">
+      <span>ABOUT.</span>
+      <span>FAQ.</span>
+      <span>CONTACT.</span>
+      <img src="facebook.png" alt="Facebook logo" class="facebook-logo" />
+      <img src="tiktok.jpg" alt="Tiktok logo" class="tiktok-logo" />
+      <img src="instagram.png" alt="Instagram logo" class="instagram-logo" />
+    </nav>
+
+    <!-- Random Playlist Generator Script -->
+    <script src="playlist.js"></script>
+
+  </body>
+</html>

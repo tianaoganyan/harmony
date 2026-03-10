@@ -1,0 +1,122 @@
+/* vibe_style.css */
+/* Styles for the Vibe page */
+
+.vibe-content {
+  min-height: calc(100vh - 200px);
+  padding: 3rem 16px 2rem 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.vibe-title {
+  font-size: clamp(48px, 8vw, 72px);
+  color: var(--text);
+  margin: 0 0 1rem 0;
+  font-weight: normal;
+}
+
+.vibe-subtitle {
+  font-size: clamp(18px, 4vw, 28px);
+  color: var(--text);
+  margin: 0 0 3rem 0;
+  max-width: 600px;
+}
+
+/* =========================================================
+   Playlist Generator Section
+   ========================================================= */
+.playlist-generator {
+  background: rgba(76, 58, 16, 0.2);
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.generator-heading {
+  font-size: clamp(24px, 5vw, 32px);
+  color: var(--text);
+  margin: 0 0 1rem 0;
+  font-weight: normal;
+}
+
+.generator-description {
+  font-size: clamp(14px, 3vw, 18px);
+  color: var(--text);
+  margin: 0 0 2rem 0;
+  opacity: 0.8;
+}
+
+/* =========================================================
+   Playlist Display Box
+   ========================================================= */
+.playlist-display {
+  background: #000;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.playlist-name {
+  font-size: clamp(22px, 5vw, 32px);
+  color: var(--gold);
+  margin: 0;
+  font-weight: bold;
+  text-transform: lowercase;
+}
+
+/* =========================================================
+   Generate Button
+   ========================================================= */
+.generate-btn {
+  background: var(--gold);
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  font-size: clamp(16px, 4vw, 20px);
+  font-family: "Scope One", serif;
+  cursor: pointer;
+  width: 100%;
+  
+  transition: transform 0.1s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.generate-btn:hover {
+  background: #5d4712;
+  box-shadow: 0 4px 12px rgba(76, 58, 16, 0.5);
+}
+
+.generate-btn:active {
+  transform: scale(0.95);
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 480px) {
+  .vibe-content {
+    padding: 2rem 12px 2rem 12px;
+  }
+  
+  .playlist-generator {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .vibe-content {
+    padding: 4rem 24px 3rem 24px;
+  }
+}
